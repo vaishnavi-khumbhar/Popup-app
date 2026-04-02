@@ -1,0 +1,41 @@
+/* BUTTON */
+.dragBtn {
+  padding: 20px 40px;
+  background: teal;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  margin-left: 10px;
+}
+
+/* POPUP */
+.dragPopup {
+  position: fixed;
+  width: 250px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  z-index: 999;
+}
+
+/* HEADER (DRAG AREA) */
+.dragHeader {
+  background: teal;
+  color: white;
+  padding: 10px;
+  cursor: grab;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 10px 10px 0 0;
+}
+
+/* CLOSE */
+.close {
+  cursor: pointer;
+}
+
+/* BODY */
+.dragBody {
+  padding: 15px;
+}

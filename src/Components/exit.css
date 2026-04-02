@@ -1,0 +1,56 @@
+/* OVERLAY */
+.exitOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* BOX */
+.exitBox {
+  background: #fff;
+  padding: 30px;
+  width: 350px;
+  border-radius: 12px;
+  text-align: center;
+  position: relative;
+  animation: popup 0.3s ease;
+}
+
+/* CLOSE */
+.closeBtn {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+/* BUTTON */
+.grabBtn {
+  padding: 10px 20px;
+  background: crimson;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* ANIMATION */
+@keyframes popup {
+  from {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

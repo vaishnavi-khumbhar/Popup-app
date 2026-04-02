@@ -1,0 +1,53 @@
+.offerOverlay{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.offerBox{
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+  position: relative;
+}
+
+.closeBtn{
+  position: absolute;
+  right: 10px;
+  top: 5px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.couponBox{
+  background: black;
+  color: white;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.shopBtn{
+  padding: 10px;
+  background: orange;
+  border: none;
+  cursor: pointer;
+}
+.button{
+   
+   margin-left: 130px;
+  padding: 20px 40px;
+  background: linear-gradient(45deg, orange, red);
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}

@@ -1,0 +1,75 @@
+/* BUTTON */
+.addBtn {
+  padding: 20px 40px;
+  background: orange;
+  border: none;
+  cursor: pointer;
+  color: white;
+  border-radius: 8px;
+  font-weight: bold;
+  margin-left: 10px;
+  margin-left: 130px;
+}
+
+/* POPUP (bottom right) */
+.cartPopup {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 280px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  animation: slideUp 0.4s ease;
+  z-index: 999;
+}
+
+/* CONTENT */
+.cartContent {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* CHECK ICON */
+.check {
+  color: green;
+  font-size: 22px;
+}
+
+/* ACTION BUTTONS */
+.cartActions {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.viewCart {
+  background: #eee;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.checkout {
+  background: #ff5722;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* ANIMATION */
+@keyframes slideUp {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
