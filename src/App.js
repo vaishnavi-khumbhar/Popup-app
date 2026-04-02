@@ -23,7 +23,7 @@ function App() {
 
   return (
     <><div className='img'>
-  <img src='https://t3.ftcdn.net/jpg/04/67/96/14/360_F_467961418_UnS1ZAwAqbvVVMKExxqUNi0MUFTEJI83.jpg' />
+  <img src='https://t3.ftcdn.net/jpg/04/67/96/14/360_F_467961418_UnS1ZAwAqbvVVMKExxqUNi0MUFTEJI83.jpg'  alt="Popup background" />
 
   <div className="content">
     <h1>Welcome To Pop Up</h1>
